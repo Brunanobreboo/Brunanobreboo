@@ -1,11 +1,9 @@
 ## Olá! Eu sou a Bruna 🐻‍❄️🎀
 
+<!--Estatística -->
 <div align="center">
-  <!-- Estatísticas do GitHub -->
-  <img height="180cm" src="https://github-readme-stats.vercel.app/api?username=Brunanobreboo&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/> 
-
-  <!-- Linguagens mais utilizadas -->
-  <img height="180cm" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Brunanobreboo&layout=compact&langs_count=16&theme=dracula"/>
+  <img width="400" height="180" src="https://github-stats-extended.vercel.app/api?username=Brunanobreboo&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+  <img width="400" height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Brunanobreboo&layout=compact&langs_count=16&theme=dracula"/>
 </div>
 
 <!--Linguagens-->
